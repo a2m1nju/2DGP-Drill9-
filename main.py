@@ -28,15 +28,15 @@ def reset_world():
     #world = []
 
     grass1 = Grass1()
-    game_world.add_object(grass1, 1)
+    game_world.add_object(grass1, 2)
     #world.append(grass)
 
     grass2 = Grass2()
-    game_world.add_object(grass2, 1)
+    game_world.add_object(grass2, 0)
 
 
     boy = Boy()
-    game_world.add_object(boy, 0)
+    game_world.add_object(boy, 1)
     #world.append(boy)
 
 
