@@ -148,7 +148,7 @@ class Boy:
 
     def fire_ball(self):
         ball = Ball(self.x, self.y, self.face_dir*10)
-        game_world.add_object(ball, 1)
+        game_world.add_object(ball, 0)
 
         #if self.face_dir == 1:
             #print('Fire Ball to Right')
